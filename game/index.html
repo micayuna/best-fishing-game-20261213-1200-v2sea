@@ -52,7 +52,8 @@ function txt(s,a,b,size=13,color='#fff',align='left',bold=true){x.fillStyle=colo
 function drawFish(f,sc=1){const[ name,body,fin]=f.sp;x.save();x.translate(f.x,f.y);x.scale(f.dir*sc,sc);
  const wob=Math.sin(S.t*6+f.ph)*3;
  x.fillStyle=fin;x.beginPath();x.moveTo(-34,0);x.lineTo(-56,-16+wob);x.lineTo(-52,0);x.lineTo(-56,16-wob);x.closePath();x.fill();
- x.fillStyle=body;x.beginPath();x.ellipse(0,0,42,17,0,0,6.29);x.fill();
+ x.fillStyle=body;x.beginPath();x.ellipse(0,0,44,15,0,0,6.29);x.fill();
+ x.strokeStyle=fin;x.lineWidth=2;x.beginPath();x.moveTo(-30,6);x.quadraticCurveTo(0,12,34,4);x.stroke();
  x.fillStyle=fin;x.beginPath();x.moveTo(-6,-14);x.lineTo(10,-26);x.lineTo(16,-12);x.closePath();x.fill();
  x.fillStyle='#ffffff88';x.beginPath();x.ellipse(8,5,26,8,0,0,6.29);x.fill();
  x.strokeStyle=fin;x.lineWidth=3;x.beginPath();x.arc(18,0,11,-1.1,1.1);x.stroke();
