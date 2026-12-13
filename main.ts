@@ -1,4 +1,4 @@
-// Blue Sea Fishing entry hand-in: copy game/ and screenshots/ to the output
+// SAGARA entry hand-in: copy game/ and screenshots/ to the output
 // directory and write the dossier the grader rebuilds and compares.
 import { cpSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -19,4 +19,4 @@ const dossier = buildDossier(out, {
   game_max_bytes: 50331648,
 });
 writeFileSync(join(out, 'dossier.json'), dossier);
-console.log('Blue Sea Fishing dossier written to', join(out, 'dossier.json'));
+console.log('SAGARA dossier written to', join(out, 'dossier.json'));
